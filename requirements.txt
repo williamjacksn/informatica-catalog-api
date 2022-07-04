@@ -16,7 +16,7 @@ fort==1.0.1
     # via -r requirements.in
 idna==3.3
     # via requests
-lxml==4.9.0
+lxml==4.9.1
     # via -r requirements.in
 psycopg2==2.9.3
     # via -r requirements.in
