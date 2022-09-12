@@ -1,5 +1,9 @@
-version: '3.8'
-
 services:
-  catalog-api:
+  shell:
+    entrypoint:
+      - /bin/sh
     image: ghcr.io/informatica-na-presales-ops/informatica-catalog-api
+    init: true
+    volumes:
+      - ./:/home/python/informatica-catalog-api
+    working_dir: /home/python/informatica-catalog-api
